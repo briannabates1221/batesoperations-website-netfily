@@ -1,0 +1,83 @@
+.eyebrow {
+  margin: 0 0 0.7rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.workflow-card, .sample-record {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: clamp(18px, 4vw, 34px);
+}
+
+.workflow-card {
+  background: #18252e;
+  border-color: #5e7381;
+}
+
+.workflow-card ol {
+  margin: 1.25rem 0;
+  padding-inline-start: 1.5rem;
+}
+
+.workflow-card li {
+  padding: 10px 0 10px 4px;
+  border-bottom: 1px solid #506571;
+}
+
+.workflow-note, .field-hint, figcaption {
+  font-size: 0.9rem;
+}
+
+.workflow-note {
+  color: #d4dde3;
+  margin: 0;
+}
+
+.offer-band, .sample-record {
+  background: var(--soft);
+}
+
+.sample-figure {
+  margin: 1.25rem 0 2rem;
+}
+
+.sample-record dl {
+  margin: 0;
+}
+
+.sample-record dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.sample-record dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+figcaption, .field-hint {
+  color: var(--muted);
+  margin: 0.5rem 0 0;
+}
+
+.run-list li {
+  margin-block: 0.35rem;
+}
+
+.nav a.btn[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

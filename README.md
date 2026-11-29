@@ -1,30 +1,12 @@
 # Bates Operations website
 
-Plain HTML site for the $149 HazCom Update Pack, with a buyer chat bot. Netlify publishes this folder as is (no build step). Settings are in `netlify.toml`.
+Static website for the client onboarding documentation pilot. Netlify publishes the repository root without a build command.
 
-## Buyer chat bot
-- Floating "Questions? Ask here" button on every page (`assets/chat.js`, `assets/chat.css`).
-- **Works with no setup and no cost.** It answers from a built-in answer bank copied from the FAQ and pack page: price, what's included, turnaround, ordering, payment, states, ISNetworld/Avetta, OSHA HazCom basics.
-- Questions it can't answer get a hand-off: call or text 469-891-6699, or "Ask Brianna", which opens the request form with the question filled in.
-- It never says a roofer is in violation, and never promises compliance, approvals or legal outcomes.
-- Edit answers in the `KB` list at the top of `assets/chat.js`. Keep them in sync with `faq.html` and `hazcom-update-pack.html`.
-- Test link: add `?chat=1` to any page URL to open the chat on load.
+## Preview and release
 
-### Optional: real AI answers (off until you turn it on)
-`netlify/functions/chat.mjs` lets Claude answer questions the answer bank doesn't cover, using only the site's facts. It stays off until you add a key:
-1. Get an API key at console.anthropic.com (pay-as-you-go; you're billed per message).
-2. Netlify > your site > Site configuration > Environment variables > Add `ANTHROPIC_API_KEY`.
-3. Optional: add `CHAT_MODEL` to choose a model (default `claude-opus-5-5`; `claude-haiku-5-5` costs far less per message).
-4. Redeploy. Never put the key in this repo.
+1. From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000` to review the pages. Local preview does not process form submissions.
+2. Check that Netlify Forms detection is enabled before deploying. The `onboarding-pilot` form is detected at deploy time. Configure form notifications for the monitored business inbox.
+3. On a deploy preview, submit a clearly labeled synthetic inquiry using a mailbox you control. Verify the confirmation page, the recorded submission, and inbox delivery. If preview submission handling is unavailable, repeat on production immediately after release and use the previous successful deployment to roll back if the lead path fails.
+4. After release, check the homepage, sample, mobile navigation, contact form, and existing HazCom order support link.
 
-## Before taking orders
-1. Business email on the site: brianna@batesoperations.com (every page, llms.txt and the schema).
-2. Payment: there's no checkout. Orders go through `contact.html`; terms and payment details go out with the order confirmation.
-3. Request form: it opens the visitor's email app. Netlify Forms can collect submissions instead.
-4. Terms of service: the site says they're being finalized with an attorney. Keep that true.
-
-## Files
-- `index.html`, `hazcom-update-pack.html`, `faq.html`, `about.html`, `contact.html`, `404.html`
-- `assets/` styles, chat bot, images; `downloads/` free sample PDF
-- `robots.txt`, `sitemap.xml`, `llms.txt`
-- `netlify.toml`, `netlify/functions/chat.mjs`, `package.json` (only for the optional AI function)
+The historical HazCom sample remains accessible at its old direct URL with a noindex header. The old sales route provides support for existing orders. The prior site can be recovered from the preceding deployment or Git history.
