@@ -1,15 +1,11 @@
 # Netlify settings for the Bates Operations site.
-# Plain HTML, no build step. The only server code is the optional chat function.
+# Plain HTML with native Netlify Forms.
 [build]
   publish = "."
 
 # Keep published links aligned with the .html canonical URLs.
 [build.processing.html]
   pretty_urls = false
-
-[functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
 
 # Preserve inbound links while sending visitors to the canonical pages.
 [[redirects]]
@@ -49,11 +45,6 @@
   status = 404
   force = true
 [[redirects]]
-  from = "/package.json"
-  to = "/404.html"
-  status = 404
-  force = true
-[[redirects]]
   from = "/README.md"
   to = "/404.html"
   status = 404
@@ -64,3 +55,8 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/downloads/sample-hazcom-program-example-roofing-co.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
