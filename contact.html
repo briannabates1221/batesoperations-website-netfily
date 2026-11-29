@@ -138,8 +138,8 @@
 </div></section>
 <section class="band"><div class="wrap two">
 <div>
-<!-- FORM: this form opens the visitor's email app. For a real inbox submission, point action at a form service (Formspree, Netlify Forms, Basin) and remove the script. -->
-<form id="req" novalidate>
+<form id="req" name="hazcom-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<p hidden><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <div><label for="type">I want to</label>
 <select id="type" name="type">
 <option value="pack">Order the $149 HazCom Update Pack</option>
@@ -160,8 +160,7 @@
 </div>
 <div><label for="msg">Anything we should know?</label><textarea id="msg" name="msg" placeholder="For example: a GC asked for our HazCom program by Friday."></textarea></div>
 <div><button class="btn btn-red" type="submit">Send request</button></div>
-<p id="status" class="status" hidden></p>
-<p class="note">Sending opens your email app with your details filled in. Nothing is sent until you press send there.</p>
+<p id="status" class="status" role="status" tabindex="-1" hidden></p>
 </form>
 </div>
 <div>
@@ -182,14 +181,33 @@ const f=document.getElementById('req'),st=document.getElementById('status'),t=do
 const q=new URLSearchParams(location.search).get('type');
 if(q&&[...t.options].some(o=>o.value===q))t.value=q;
 const pm=new URLSearchParams(location.search).get('msg');if(pm)document.getElementById('msg').value=pm.slice(0,500);
-f.addEventListener('submit',e=>{
+const button=f.querySelector('button[type="submit"]');
+const showStatus=message=>{st.textContent=message;st.hidden=false;st.focus();};
+f.addEventListener('submit',async e=>{
  e.preventDefault();
- const v=id=>document.getElementById(id).value.trim();
- if(!v('name')||!v('company')||!v('email')){st.hidden=false;st.textContent='Please add your name, company and email.';return;}
- const subj={pack:'HazCom pack order',sample:'Free sample request',question:'Question'}[t.value]+' - '+v('company');
- const body=['Request: '+t.options[t.selectedIndex].text,'Name: '+v('name'),'Company: '+v('company'),'Email: '+v('email'),'Phone: '+v('phone'),'State: '+v('state'),'Employees: '+v('crew'),'','Notes:',v('msg')].join('\n');
- location.href='mailto:brianna@batesoperations.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
- st.hidden=false;st.textContent='Your email app should open with this request filled in. If it didn\'t, email brianna@batesoperations.com or call or text 469-891-6699.';
+ if(button.disabled)return;
+ if(!f.elements.namedItem('form-name')){
+  showStatus('Online sending is temporarily unavailable. Please call or text 469-891-6699 or use the email link on this page.');
+  return;
+ }
+ button.disabled=true;
+ button.textContent='Sending…';
+ try{
+  const response=await fetch('/contact.html',{
+   method:'POST',
+   headers:{'Content-Type':'application/x-www-form-urlencoded'},
+   body:new URLSearchParams(new FormData(f))
+  });
+  if(!response.ok)throw new Error('Request submission failed');
+  f.reset();
+  if(q&&[...t.options].some(o=>o.value===q))t.value=q;
+  showStatus('Request received. We’ll follow up by email.');
+ }catch{
+  showStatus('We couldn’t confirm your request. Your details are still here. Try again, or call or text 469-891-6699.');
+ }finally{
+  button.disabled=false;
+  button.textContent='Send request';
+ }
 });
 }
 </script>
