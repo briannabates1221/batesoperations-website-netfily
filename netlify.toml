@@ -3,9 +3,44 @@
 [build]
   publish = "."
 
+# Keep published links aligned with the .html canonical URLs.
+[build.processing.html]
+  pretty_urls = false
+
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
+
+# Preserve inbound links while sending visitors to the canonical pages.
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hazcom-update-pack"
+  to = "/hazcom-update-pack.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 301
+  force = true
 
 # Keep repo files that aren't web pages from being served.
 [[redirects]]
