@@ -1,13 +1,16 @@
 # Bates Operations
 
-> Bates Operations, owned by Brianna Bates in Killeen, Texas, helps small commercial roofing and electrical subcontractors organize GC prequalification and onboarding document requests. The starting service is a $149 GC Document Gap Review for one contractor and one actual GC request. It provides a requirements checklist, evidence/gap tracker, organized file index, handoff note and one clarification/revision cycle. Scope, price and timing are confirmed after reviewing the request and before paid work. Contact: 469-891-6699; brianna@batesoperations.com.
+> Bates Operations, owned by Brianna Bates in Killeen, Texas, provides business startup, websites and branding, marketing, automation, CRM and software, administrative support, safety documentation and recurring support for contractors and small businesses. Contact: 469-891-6699; brianna@batesoperations.com. Projects and ongoing services are quoted by scope. The $149 Contractor Document Gap Review covers one contractor and one actual GC request.
 
 Last updated: 2026-11-30
 
-## Current service
-- [Home](https://batesoperations.com/): GC paperwork support for small commercial roofing and electrical subcontractors.
+## Business services
+- [Full service catalog](https://batesoperations.com/services.html): business startup assistance; branding and website development; marketing and lead generation; AI and business automation; CRM and software management; administrative and back-office support; safety and compliance documentation; recurring business support. Software subscriptions and ad spend are separate unless agreed. No guaranteed outcomes or regulated professional advice.
+
+## Document review and resources
+- [Home](https://batesoperations.com/): Business operations for contractors and small businesses.
 - [GC Document Gap Review](https://batesoperations.com/gc-document-gap-review.html): scope, deliverables, inputs and responsibilities.
-- [Fictional GC review sample](https://batesoperations.com/gc-document-gap-review-sample.html): invented electrical subcontractor request with eight items; six open, one ready for contractor approval and one awaiting assembly. Demonstration only; no actual client result, official records, submission or approval.
+- [Simulated GC review sample](https://batesoperations.com/gc-document-gap-review-sample.html): invented electrical subcontractor request with eight items; six open, one ready for contractor approval and one awaiting assembly. Demonstration only; no actual client result, official records, submission or approval.
 - [Service FAQ](https://batesoperations.com/faq.html)
 - [About](https://batesoperations.com/about.html)
 - [Discuss a request](https://batesoperations.com/contact.html): send a short summary and due date; no checkout.
@@ -27,7 +30,7 @@ Last updated: 2026-11-30
 
 ## Separate optional HazCom service
 - [Roofing HazCom pack](https://batesoperations.com/hazcom-update-pack.html): separate $149 one-time document service for eligible roofing contractors in federal OSHA states, built from client SDSs and actual practices. Confirm fit and timing before ordering. It is a separate service from the GC Document Gap Review.
-- [Fictional HazCom sample](https://batesoperations.com/hazcom-sample.html): earlier educational roofing sample, not a completed GC submission.
+- [HazCom demo](https://batesoperations.com/hazcom-sample.html): earlier educational roofing sample, not a completed GC submission.
 
 ## Educational roofing library
 - [Resources](https://batesoperations.com/resources.html)

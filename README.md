@@ -4,16 +4,16 @@ Static HTML, published by the existing Netlify batesops project from main at bat
 
 ## Current focus
 
-GC prequalification/onboarding document organization for small commercial electrical subcontractors. The GC Document Gap Review covers one contractor, one GC request, a requirements checklist, evidence/gap tracker, file index, handoff and one clarification/revision cycle. Confirm scope, price and delivery date after reviewing the request. The earlier $149 roofing HazCom pack remains separately scoped and optional. Roofing articles and original URLs are preserved.
+Business operations for contractors and small service businesses: eight service categories covering launch, branding/websites, marketing, automation, CRM/software, administration, safety documentation and recurring support. The $149 Contractor Document Gap Review remains a limited offer for one contractor and one actual GC request. The separate $149 roofing HazCom pack remains optional. Other work is custom quoted. No guaranteed marketing, compliance or approval outcomes.
 
 ## Pages and accuracy
 
-- index.html, gc-document-gap-review.html: current audience and offer.
-- gc-document-gap-review-sample.html: fictional demonstration, never customer proof.
-- contact.html: same registered hazcom-request Netlify form name and submission/error handling; new review, trade and deadline fields. Keep the form name until notification routing is deliberately migrated. No sensitive file uploads or checkout.
+- index.html and services.html: broader service positioning and full catalog; gc-document-gap-review.html preserves the scoped $149 offer.
+- gc-document-gap-review-sample.html: simulated demonstration, never customer proof.
+- contact.html: same registered hazcom-request Netlify form name and submission/error handling; expanded service and industry selections; existing field names preserved. Keep the form name until notification routing is deliberately migrated. No sensitive file uploads or checkout.
 - faq.html, about.html, llms.txt: current business facts and responsibilities.
 - resources.html and five roofing articles: retained educational library.
-- hazcom-update-pack.html and hazcom-sample.html: separate optional roofing document service and fictional sample.
+- hazcom-update-pack.html and hazcom-sample.html: separate optional roofing document service and simulated sample.
 
 The client verifies facts, approves records and controls submission. Professional safety, training, legal and insurance judgments are outside the administrative review. No approval or compliance guarantees.
 

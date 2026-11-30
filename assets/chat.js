@@ -1,32 +1,38 @@
-/* Bates Operations website assistant. Facts match the GC review scope and service FAQ.
+/* Bates Operations website assistant. Facts match the broader service catalog and service FAQ.
    Built-in answers are free; unmatched questions use the existing optional AI fallback. */
 (function () {
   'use strict';
   if (window.__boChat) return; window.__boChat = 1;
   var PHONE = '469-891-6699', TEL = 'tel:+14698916699';
   var ORDER = {t: 'Discuss your request', h: '/contact.html', main: 1};
-  var SAMPLE = {t: 'See the fictional sample', h: '/gc-document-gap-review-sample.html'};
+  var SAMPLE = {t: 'See the simulated sample', h: '/gc-document-gap-review-sample.html'};
   var PACK = {t: 'GC review scope', h: '/gc-document-gap-review.html'};
   var FAQ = {t: 'Service FAQ', h: '/faq.html'};
   var CALL = {t: 'Call or text ' + PHONE, h: TEL};
   var ELECTRIC = {t: "Electrical contractor services", h: "/electrical-contractor-paperwork.html"};
   var ROOF = {t: "Roofing contractor services", h: "/roofing-contractor-paperwork.html"};
+  var SERVICES = {t: 'Explore all services', h: '/services.html'};
   var KB = [
+    {s: "what services|what do you offer|help my business|all services|service catalog|other services|what can you do", w: "services|business", a: "<p>We help contractors and small businesses launch and grow with startup support, websites and branding, marketing, lead generation, AI automation, CRM and software setup, administration, safety paperwork and ongoing support. Each project is scoped and quoted individually.</p>", acts: [SERVICES, ORDER]},
+    {s: "starting a business|start a business|startup|new roofing company|new business|launch", w: "start|roofing", a: "<p>We can help you launch with a website, business email, brand, local business profile, lead intake, estimate templates, CRM and organized documents. Tell us what you already have and what needs setting up.</p>", acts: [SERVICES, {t: "Discuss startup support", h: "/contact.html?type=startup"}]},
+    {s: "website|logo|branding|web design|seo|google business profile|marketing|lead generation|google ads|facebook ads|social media", w: "leads|online", a: "<p>We offer websites, branding, local SEO, Google Business Profile assistance, lead generation and campaign management. We agree on deliverables and pricing; advertising spend and software costs are separate unless quoted. Results are not guaranteed.</p>", acts: [SERVICES, ORDER]},
+    {s: "automation|automate|crm|software|chatbot|follow up|follow-up|missed call|job tracking|integration", w: "ai|workflow", a: "<p>We can scope CRM and software setup, lead capture, automated follow-ups, appointment and invoice reminders, integrations and job tracking. We confirm which tools you use and what access is needed before starting.</p>", acts: [SERVICES, ORDER]},
+    {s: "ongoing support|back office|back-office|administrative support|monthly support|maintenance|invoice template|estimate template", w: "admin|ongoing", a: "<p>We offer project-based or recurring support for documents, templates, workflows, websites, CRM, automation and reporting. Ongoing work is quoted separately based on the agreed scope.</p>", acts: [SERVICES, ORDER]},
     {s: "document cleanup|paperwork cleanup|no gc|without a gc|organize records|outdated paperwork|missing records", w: "cleanup|records", a: "<p>We can discuss a separately quoted administrative document cleanup for roofing and electrical contractors even without an active GC request. The $149 GC review is still for one actual GC prequalification or onboarding request. Technical safety judgments remain with qualified professionals.</p>", acts: [ELECTRIC, ROOF, ORDER]},
-    {s: "price|cost|how much|fee|quote|pricing|149|subscription|monthly", w: "pay|money", a: "<p>The GC Document Gap Review costs $149 for one contractor and one GC request. We confirm fit, scope, terms and timing before payment, then send a Stripe invoice.</p><p>The separate roofing HazCom pack is $149; that price covers its own document scope and does not buy a complete GC paperwork packet.</p>", acts: [ORDER, PACK]},
-    {s: "turnaround|how fast|how long|how soon|48|rush|deadline|deliver|delivery|friday", w: "time|when|days", a: "<p>Tell us your GC deadline. We confirm a workable delivery date after reviewing the request and usable inputs. The GC Document Gap Review has no automatic 48-hour promise.</p>", acts: [ORDER]},
+    {s: "price|cost|how much|fee|quote|pricing|149|subscription|monthly", w: "pay|money", a: "<p>The Contractor Document Gap Review costs $149 for one contractor and one GC request. Other business services and ongoing support are quoted individually. We confirm fit, scope, terms and timing before payment.</p><p>The separate roofing HazCom pack is $149; that price covers its own document scope and does not buy a complete GC paperwork packet.</p>", acts: [ORDER, PACK]},
+    {s: "turnaround|how fast|how long|how soon|48|rush|deadline|deliver|delivery|friday", w: "time|when|days", a: "<p>Tell us your project or GC deadline. We confirm a workable delivery date after reviewing the request and usable inputs. The GC Document Gap Review has no automatic 48-hour promise.</p>", acts: [ORDER]},
     {s: "what do i get|what is included|what's included|included|includes|deliverables|contents|scope|what comes", w: "review|service", a: "<p>For one contractor and one GC request: a requirements checklist, evidence and gap tracker, organized file index and handoff note, plus one clarification/revision cycle. Extra document preparation, requests or ongoing work need separate scope.</p>", acts: [PACK, SAMPLE]},
     {s: "isnetworld|avetta|approval|approved|score|compliance|compliant|guarantee|bid|prequalification|onboarding", w: "platform|gc", a: "<p>We organize the actual GC request and supplied evidence, flag missing items and prepare a handoff for your review. The GC or platform determines acceptance. We do not guarantee approval, scores, compliance or contract awards.</p>", acts: [PACK, ORDER]},
-    {s: "who is it for|who do you help|electrical|electrician|texas|location|where|trade|roofer|roofing", w: "company|contractor", a: "<p>We support small commercial roofing and electrical subcontractors with a real GC prequalification or onboarding request and a deadline. Based in Killeen, Texas. We also discuss separate quotes for administrative document cleanup. Other trades can ask us to check fit. The roofing HazCom pack remains a separate option.</p>", acts: [ELECTRIC, ROOF, ORDER]},
+    {s: "who is it for|who do you help|electrical|electrician|texas|location|where|trade|roofer|roofing", w: "company|contractor", a: "<p>We support contractors, especially roofing and electrical businesses, and other small service businesses. Startup, websites, marketing, automation, administrative and document support are separately scoped. The $149 review is for an actual GC request. Based in Killeen, Texas.</p>", acts: [ELECTRIC, ROOF, ORDER]},
     {s: "portal|password|upload|submit|submission|login|access", w: "account", a: "<p>Portal access and submission are outside the starting review. Your team approves records and controls submission. Send only a summary through the form or chat; agree on secure file sharing before sending sensitive records, and never send passwords.</p>", acts: [ORDER]},
     {s: "insurance|training|certificate|license|safety|osha|legal|attorney|fine|violation|fall protection", w: "professional", a: "<p>We identify missing documents and track the next action. Genuine records come from the responsible company, broker or training provider. Insurance, legal and technical safety judgments belong with qualified professionals. Paperwork does not replace training or physical safety measures.</p>", acts: [ORDER, FAQ]},
     {s: "hazcom|sds|hazard communication|written program|chemical", w: "pack", a: "<p>The roofing HazCom pack remains a separate, optional $149 document service for eligible roofers in federal OSHA states, using their own SDSs and work practices. Confirm fit and timing before ordering. It is different from the GC Document Gap Review.</p>", acts: [{t: "Optional HazCom pack", h: "hazcom-update-pack.html"}, ORDER]},
-    {s: "sample|example|preview|demonstration", w: "see|fictional", a: "<p>See a fictional electrical subcontractor request mapped to eight items: six open, one ready for contractor approval and one awaiting assembly. All organizations and records are invented. It demonstrates the review; nothing is submitted or GC-approved.</p>", acts: [SAMPLE]},
-    {s: "what do you need|what do i send|intake|provide|request|start|order|payment|terms|refund", w: "send|pay", a: "<p>Start with your trade, the kind of GC request, due date and unresolved items. We discuss fit, scope, price, terms, secure file sharing and timing before paid work starts. There is no website checkout. Ask Brianna about any specific payment or terms question.</p>", acts: [ORDER, CALL]},
+    {s: "sample|example|preview|demonstration|demo", w: "see|simulated", a: "<p>See a simulated electrical subcontractor request mapped to eight items: six open, one ready for contractor approval and one awaiting assembly. All organizations and records are invented. It demonstrates the review; nothing is submitted or GC-approved.</p>", acts: [SAMPLE]},
+    {s: "what do you need|what do i send|intake|provide|request|start|order|payment|terms|refund", w: "send|pay", a: "<p>Start with your industry, what you need, your current tools and any deadline. For a GC review, describe the actual request and unresolved items. We discuss fit, scope, price, terms, secure file sharing and timing before paid work starts. There is no website checkout. Ask Brianna about any specific payment or terms question.</p>", acts: [ORDER, CALL]},
     {s: "contact|brianna|owner|phone|email|human|real person|call|text", w: "who", a: "<p>Bates Operations is owned by Brianna Bates in Killeen, Texas. Call or text 469-891-6699, email brianna@batesoperations.com or use the inquiry form.</p>", acts: [CALL, ORDER]},
-    {s: "hello|hi|hey|howdy", w: "", a: "<p>Hi! I can answer questions about the GC Document Gap Review, its scope, timing and our fictional sample.</p>", acts: [PACK, SAMPLE]}
+    {s: "hello|hi|hey|howdy", w: "", a: "<p>Hi! I can answer questions about our business services, the $149 document review and example workflows.</p>", acts: [PACK, SAMPLE]}
   ];
-  var CHIPS = ["What is included?", "How much does it cost?", "How fast is delivery?", "Who is it for?", "Can I see a sample?", "Will you submit the packet?"];
+  var CHIPS = ["What services do you offer?", "Can you help my startup?", "Can you build a website?", "Can you set up CRM and automation?", "How much does it cost?", "Can I see a demo?"];
 
   function norm(t) { return ' ' + t.toLowerCase().replace(/[’']/g, '\'').replace(/[^a-z0-9$' -]+/g, ' ').replace(/\s+/g, ' ').trim() + ' '; }
   function hit(text, term) {
@@ -58,7 +64,7 @@
   box.id = 'bo-chat'; box.className = 'bo-chat'; box.hidden = true;
   box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Ask Bates Operations');
   box.innerHTML =
-    '<div class="bo-chat-head"><div style="flex:1"><h2>Ask Bates Operations</h2><p>GC document-request questions</p></div>' +
+    '<div class="bo-chat-head"><div style="flex:1"><h2>Ask Bates Operations</h2><p>Business service questions</p></div>' +
     '<button type="button" class="bo-chat-x" aria-label="Close chat">&times;</button></div>' +
     '<div class="bo-chat-log" role="log" aria-live="polite"></div>' +
     '<div class="bo-chips"></div>' +
@@ -133,7 +139,7 @@
   function open() {
     box.hidden = false; btn.setAttribute('aria-expanded', 'true');
     if (!log.children.length) {
-      say('<p>Hi, I answer questions about the <b>GC Document Gap Review</b> for commercial roofing and electrical subcontractors: scope, timing, next steps and our fictional sample.</p><p>Send questions only. Please keep sensitive company records and passwords out of the chat.</p>');
+      say('<p>Hi, I can help you explore <b>Bates Operations services</b> for contractors and small businesses: startup support, websites, marketing, automation, software, administration and document reviews.</p><p>Send questions only. Please keep sensitive company records and passwords out of the chat.</p>');
       drawChips();
     }
     input.focus();
