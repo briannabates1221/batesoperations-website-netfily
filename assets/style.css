@@ -148,3 +148,14 @@ textarea{min-height:120px;resize:vertical}
 }
 @keyframes reveal-on-scroll{from{opacity:.65;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @media print{.brand{font-size:19px;width:auto}.brand::before{display:none}.brand svg{display:block}}
+
+/* Quiet neutral palette with a muted evergreen accent. */
+:root{--bg:light-dark(#fff,#171b19);--ink:light-dark(#272d29,#f0f2ef);--mut:light-dark(#59615b,#bbc3bb);--rule:light-dark(#d9dfda,#39423c);--soft:light-dark(#f2f5f2,#202722);--slate:#303b34;--slate2:#49584c;--red:light-dark(#425e4a,#a6c6ab);--redbg:#425e4a;--yel:#d7e8d9}
+.hero{background-image:none}
+.btn-red:hover{background:#304739}
+.cta-band{background:var(--slate)}
+.foot{background:#252e28}
+.hero .card{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.2);box-shadow:none}
+.pagehead+.band .card{box-shadow:none}
+.steps li{border-top-width:3px}
+.bo-chat-btn{box-shadow:0 4px 14px rgba(0,0,0,.15)}
