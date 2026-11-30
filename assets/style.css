@@ -159,3 +159,15 @@ textarea{min-height:120px;resize:vertical}
 .pagehead+.band .card{box-shadow:none}
 .steps li{border-top-width:3px}
 .bo-chat-btn{box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.nav-toggle{display:none}
+@media(max-width:600px){
+  .top .wrap{gap:8px 10px;justify-content:flex-start}
+  .brand{width:145px;margin-right:auto}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid rgba(255,255,255,.65);border-radius:4px;background:transparent;color:#fff;font:700 15px Archivo,system-ui,sans-serif;cursor:pointer;order:1}
+  .top .nav{order:3;flex-basis:100%;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:8px 0}
+  .top .nav[hidden]{display:none}
+  .top .nav a{padding:10px 4px}
+  .top .nav a.btn{margin-top:8px}
+  .top .bo-chat-btn{position:static;order:2;min-height:44px;padding:8px 12px;font-size:0;box-shadow:none}
+  .top .bo-chat-btn::after{content:'Chat';font-size:15px}
+}
