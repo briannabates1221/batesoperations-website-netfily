@@ -166,6 +166,13 @@ textarea{min-height:120px;resize:vertical}
 .example-items b{margin-top:4px;color:#cbded0;font-size:13px}
 .example-caption{font-size:14px;color:#dce8df}
 .example-link{color:#fff;font-weight:700}
+/* Sage green with a warm clay accent. */
+:root{--slate:#50685a;--slate2:#6b8272;--red:light-dark(#914a36,#f2b49e);--redbg:#914a36}
+.btn-red:hover{background:#713727}
+.foot{background:#30483b}
+.cta-band{background:var(--slate)}
+.hero .lead,.pagehead .lead{color:#fff}
+.hero .meta,.crumbs{color:#edf4ee}
 @media(max-width:600px){
   .top .wrap{gap:8px 10px;justify-content:flex-start}
   .brand{width:145px;margin-right:auto}
