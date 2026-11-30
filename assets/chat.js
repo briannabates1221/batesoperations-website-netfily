@@ -142,7 +142,21 @@
   box.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   form.addEventListener('submit', function (e) { e.preventDefault(); if (busy) return; var q = input.value; input.value = ''; send(q); });
 
-  function mount() { d.body.appendChild(btn); d.body.appendChild(box); if (/[?&]chat=1/.test(location.search)) open(); }
+  function mount() {
+    var header = d.querySelector('.top .wrap'), nav = header && header.querySelector('.nav');
+    if (header && nav) {
+      var menu = d.createElement('button');
+      menu.type = 'button'; menu.className = 'nav-toggle'; menu.textContent = 'Menu';
+      nav.id = 'site-navigation'; nav.hidden = true;
+      menu.setAttribute('aria-controls', nav.id); menu.setAttribute('aria-expanded', 'false');
+      menu.addEventListener('click', function () {
+        nav.hidden = !nav.hidden;
+        menu.setAttribute('aria-expanded', String(!nav.hidden));
+      });
+      header.insertBefore(menu, nav); header.appendChild(btn);
+    } else { d.body.appendChild(btn); }
+    d.body.appendChild(box); if (/[?&]chat=1/.test(location.search)) open();
+  }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', mount); else mount();
   window.BOChat = { match: match, open: open, send: send };
 })();
