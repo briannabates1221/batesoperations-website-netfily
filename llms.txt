@@ -2,7 +2,7 @@
 
 > Bates Operations, owned by Brianna Bates in Killeen, Texas, helps small commercial roofing and electrical subcontractors organize GC prequalification and onboarding document requests. The starting service is a $149 GC Document Gap Review for one contractor and one actual GC request. It provides a requirements checklist, evidence/gap tracker, organized file index, handoff note and one clarification/revision cycle. Scope, price and timing are confirmed after reviewing the request and before paid work. Contact: 469-891-6699; brianna@batesoperations.com.
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Current service
 - [Home](https://batesoperations.com/): GC paperwork support for small commercial roofing and electrical subcontractors.
@@ -11,6 +11,11 @@ Last updated: 2026-11-29
 - [Service FAQ](https://batesoperations.com/faq.html)
 - [About](https://batesoperations.com/about.html)
 - [Discuss a request](https://batesoperations.com/contact.html): send a short summary and due date; no checkout.
+
+## Industry-specific document support
+- [Electrical contractors](https://batesoperations.com/electrical-contractor-paperwork.html): Licenses, insurance, electrical safety paperwork, training records and GC onboarding files.
+- [Roofing contractors](https://batesoperations.com/roofing-contractor-paperwork.html): Fall protection records, HazCom and SDS files, crew records and GC onboarding paperwork.
+- Existing document cleanup and organization can be separately quoted even without an active GC request. The $149 GC Document Gap Review stays limited to one contractor and one actual GC request.
 
 ## Responsibilities and scope
 - Contractors verify facts, provide genuine source records, obtain signatures, approve the packet and control submission.
