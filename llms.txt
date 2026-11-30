@@ -1,6 +1,6 @@
 # Bates Operations
 
-> Bates Operations, owned by Brianna Bates in Killeen, Texas, helps small commercial electrical subcontractors organize GC prequalification and onboarding document requests. The starting service is a GC Document Gap Review for one contractor and one actual GC request. It provides a requirements checklist, evidence/gap tracker, organized file index, handoff note and one clarification/revision cycle. Scope, price and timing are confirmed after reviewing the request and before paid work. Contact: 469-891-6699; brianna@batesoperations.com.
+> Bates Operations, owned by Brianna Bates in Killeen, Texas, helps small commercial electrical subcontractors organize GC prequalification and onboarding document requests. The starting service is a $149 GC Document Gap Review for one contractor and one actual GC request. It provides a requirements checklist, evidence/gap tracker, organized file index, handoff note and one clarification/revision cycle. Scope, price and timing are confirmed after reviewing the request and before paid work. Contact: 469-891-6699; brianna@batesoperations.com.
 
 Last updated: 2026-11-29
 
@@ -21,7 +21,7 @@ Last updated: 2026-11-29
 - Send summaries only through the form/chat. Agree on secure file sharing before exchanging sensitive company or worker records; never send passwords.
 
 ## Separate optional HazCom service
-- [Roofing HazCom pack](https://batesoperations.com/hazcom-update-pack.html): separate $149 one-time document service for eligible roofing contractors in federal OSHA states, built from client SDSs and actual practices. Confirm fit and timing before ordering. Its price and delivery terms do not apply to the GC Document Gap Review.
+- [Roofing HazCom pack](https://batesoperations.com/hazcom-update-pack.html): separate $149 one-time document service for eligible roofing contractors in federal OSHA states, built from client SDSs and actual practices. Confirm fit and timing before ordering. It is a separate service from the GC Document Gap Review.
 - [Fictional HazCom sample](https://batesoperations.com/hazcom-sample.html): earlier educational roofing sample, not a completed GC submission.
 
 ## Educational roofing library
