@@ -130,3 +130,21 @@ textarea{min-height:120px;resize:vertical}
 @media(prefers-reduced-motion:no-preference){.hero-pic .tick{animation:tick .5s ease-out both}.hero-pic .t2{animation-delay:.25s}.hero-pic .t3{animation-delay:.5s}}
 @keyframes tick{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 @media print{.top,.cta-band,.foot,.ctas,.skip{display:none}.hero,.pagehead{background:none;color:#000}body{font-size:12pt}}
+
+/* Brand refresh: the visible image supplements the accessible link text. */
+:root{--bg:light-dark(#fff,#101a21);--ink:light-dark(#1d2932,#f2f5f6);--mut:light-dark(#485c68,#becbd2);--rule:light-dark(#ced8dd,#354954);--soft:light-dark(#edf3f5,#192730);--slate:#203541;--slate2:#365563;--red:light-dark(#a0001a,#ff8a96);--redbg:#a0001a;--yel:#ffdb70}
+.btn-red:hover{background:#780014}
+.foot{background:#14232b}
+.brand{width:210px;min-height:58px;padding:5px 8px;font-size:0}
+.brand::before{content:'';display:block;width:100%;height:48px;background:url('/assets/bates-logo-new.png') center / contain no-repeat;filter:brightness(0) invert(1)}
+.brand svg{display:none}
+.hero{background-image:radial-gradient(circle at 82% 20%,#415b69 0,transparent 42%)}
+.hero .card{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.3);box-shadow:0 14px 40px rgba(0,0,0,.12)}
+.pagehead+.band .card{background:color-mix(in srgb,var(--bg) 88%,transparent);border-color:var(--rule);box-shadow:0 12px 35px rgba(21,25,30,.08)}
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .band:not(.top):not(.foot)>.wrap{animation:reveal-on-scroll linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+  }
+}
+@keyframes reveal-on-scroll{from{opacity:.65;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media print{.brand{font-size:19px;width:auto}.brand::before{display:none}.brand svg{display:block}}
