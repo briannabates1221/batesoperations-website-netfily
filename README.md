@@ -1,30 +1,26 @@
 # Bates Operations website
 
-Plain HTML site for the $149 HazCom Update Pack, with a buyer chat bot. Netlify publishes this folder as is (no build step). Settings are in `netlify.toml`.
+Static HTML, published by the existing Netlify batesops project from main at batesoperations.com. No build step. Hosting configuration and existing form transport are unchanged.
 
-## Buyer chat bot
-- Floating "Questions? Ask here" button on every page (`assets/chat.js`, `assets/chat.css`).
-- **Works with no setup and no cost.** It answers from a built-in answer bank copied from the FAQ and pack page: price, what's included, turnaround, ordering, payment, states, ISNetworld/Avetta, OSHA HazCom basics.
-- Questions it can't answer get a hand-off: call or text 469-891-6699, or "Ask Brianna", which opens the request form with the question filled in.
-- It never says a roofer is in violation, and never promises compliance, approvals or legal outcomes.
-- Edit answers in the `KB` list at the top of `assets/chat.js`. Keep them in sync with `faq.html` and `hazcom-update-pack.html`.
-- Test link: add `?chat=1` to any page URL to open the chat on load.
+## Current focus
 
-### Optional: real AI answers (off until you turn it on)
-`netlify/functions/chat.mjs` lets Claude answer questions the answer bank doesn't cover, using only the site's facts. It stays off until you add a key:
-1. Get an API key at console.anthropic.com (pay-as-you-go; you're billed per message).
-2. Netlify > your site > Site configuration > Environment variables > Add `ANTHROPIC_API_KEY`.
-3. Optional: add `CHAT_MODEL` to choose a model (default `claude-opus-5-5`; `claude-haiku-5-5` costs far less per message).
-4. Redeploy. Never put the key in this repo.
+GC prequalification/onboarding document organization for small commercial electrical subcontractors. The GC Document Gap Review covers one contractor, one GC request, a requirements checklist, evidence/gap tracker, file index, handoff and one clarification/revision cycle. Confirm scope, price and delivery date after reviewing the request. The earlier $149 roofing HazCom pack remains separately scoped and optional. Roofing articles and original URLs are preserved.
 
-## Before taking orders
-1. Business email on the site: brianna@batesoperations.com (every page, llms.txt and the schema).
-2. Payment: there's no checkout. Orders go through `contact.html`; terms and payment details go out with the order confirmation.
-3. Request form: it opens the visitor's email app. Netlify Forms can collect submissions instead.
-4. Terms of service: the site says they're being finalized with an attorney. Keep that true.
+## Pages and accuracy
 
-## Files
-- `index.html`, `hazcom-update-pack.html`, `faq.html`, `about.html`, `contact.html`, `404.html`
-- `assets/` styles, chat bot, images; `downloads/` free sample PDF
-- `robots.txt`, `sitemap.xml`, `llms.txt`
-- `netlify.toml`, `netlify/functions/chat.mjs`, `package.json` (only for the optional AI function)
+- index.html, gc-document-gap-review.html: current audience and offer.
+- gc-document-gap-review-sample.html: fictional demonstration, never customer proof.
+- contact.html: same registered hazcom-request Netlify form name and submission/error handling; new review, trade and deadline fields. Keep the form name until notification routing is deliberately migrated. No sensitive file uploads or checkout.
+- faq.html, about.html, llms.txt: current business facts and responsibilities.
+- resources.html and five roofing articles: retained educational library.
+- hazcom-update-pack.html and hazcom-sample.html: separate optional roofing document service and fictional sample.
+
+The client verifies facts, approves records and controls submission. Professional safety, training, legal and insurance judgments are outside the administrative review. No approval or compliance guarantees.
+
+## Chat
+
+assets/chat.js contains built-in answers. netlify/functions/chat.mjs contains the same current business facts for the existing optional AI fallback. Keep both aligned with the pages. No model, credentials, dependencies or hosting settings changed. Unmatched questions use the existing optional API or a handoff to Brianna.
+
+## Inquiry verification
+
+Preserve existing Netlify form registration and notifications. Preview registration and browser validation can be checked without sending an inquiry. Receipt in the business inbox must be verified separately with an authorized test; do not claim it has been tested from registration alone.
