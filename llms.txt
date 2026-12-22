@@ -2,6 +2,8 @@
 
 > Bates Operations, run by Brianna Bates, checks AI-generated product images against approved product references for creative studios. The pilot costs $149 for one batch of up to 50 stills across a maximum of 15 SKUs. Each file is returned as Pass, Flag or Reject. Image generation, retouching and certification are not included.
 
+Based in Killeen, Texas. In-person batch walkthroughs in Killeen, Harker Heights, Copperas Cove, Belton, Temple, Waco, Georgetown, Round Rock and Austin. Phone (469) 891-6699. Email brianna@batesoperations.com. Google Business Profile: https://maps.google.com/maps?cid=619487079632774114
+
 ## Pages
 
 - [AI product image QA pilot](https://batesoperations.com/): the offer, price, limits and process
