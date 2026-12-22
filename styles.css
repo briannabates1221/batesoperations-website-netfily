@@ -67,7 +67,10 @@ img,svg{display:block;max-width:100%}
 
 /* Hero */
 .hero{padding:var(--s5) 0 0}
-.hero-text{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--s4) var(--s5);align-items:end;padding-bottom:var(--s5)}
+.hero-text{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--s4) var(--s5);align-items:center;padding-bottom:var(--s5)}
+.hero-copy .lead{margin-top:var(--s3)}
+.intro{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,41,66,.6);max-width:30rem;justify-self:end;width:100%}
+.intro svg{width:100%;height:auto}
 .hero h1{max-width:13ch}
 
 /* The light table: the one bold moment on the site */
@@ -256,7 +259,8 @@ footer p b{color:var(--navy);font-family:var(--head)}
   :root{--s6:4.5rem;--s5:3rem;--s4:2rem}
   .hero{padding-top:var(--s4)}
   .hero-text,.split,.pair,.close .wrap,.form-wrap,.choices{grid-template-columns:1fr}
-  .hero-text{gap:var(--s2);padding-bottom:var(--s4)}
+  .hero-text{gap:var(--s3);padding-bottom:var(--s4)}
+  .intro{justify-self:start;max-width:26rem}
   .table{padding:var(--s4) 0}
   .frame{--m:9px}
   .sheet{grid-template-columns:1fr}
