@@ -84,3 +84,19 @@
     });
   });
 })();
+
+// Cost calculator: rework from the visitor's own numbers.
+(function () {
+  var miss = document.getElementById("c-miss");
+  var hours = document.getElementById("c-hours");
+  var rate = document.getElementById("c-rate");
+  var out = document.getElementById("c-total");
+  if (!miss || !hours || !rate || !out) return;
+  function n(el) { var v = parseFloat(el.value); return isFinite(v) && v > 0 ? v : 0; }
+  function run() {
+    var total = Math.round(n(miss) * n(hours) * n(rate));
+    out.textContent = "$" + total.toLocaleString("en-US");
+  }
+  [miss, hours, rate].forEach(function (el) { el.addEventListener("input", run); });
+  run();
+})();
