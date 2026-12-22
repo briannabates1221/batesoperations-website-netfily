@@ -1,58 +1,210 @@
 # Netlify settings for the Bates Operations site.
-# Plain HTML, no build step. The only server code is the optional chat function.
+# Plain HTML, no build step.
 [build]
   publish = "."
 
-# Keep published links aligned with the .html canonical URLs.
 [build.processing.html]
   pretty_urls = false
 
-[functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
-
-# Preserve inbound links while sending visitors to the canonical pages.
 [[redirects]]
   from = "/index.html"
   to = "/"
   status = 301
   force = true
 
+# Pages from the earlier contractor site send visitors to the home page.
 [[redirects]]
-  from = "/hazcom-update-pack"
-  to = "/hazcom-update-pack.html"
+  from = "/about.html"
+  to = "/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/faq"
-  to = "/faq.html"
+  from = "/commercial-roofing-contractor-paperwork-checklist.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/electrical-contractor-paperwork.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/gc-document-gap-review-sample.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/gc-document-gap-review.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hazcom-sample.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hazcom-update-pack.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/resources.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-contractor-paperwork.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-hazcom-document-updates.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-sds-access-on-jobsites.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-sds-inventory.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/written-hazcom-program-roofing-checklist.html"
+  to = "/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/about"
-  to = "/about.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/commercial-roofing-contractor-paperwork-checklist"
+  to = "/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/contact"
-  to = "/contact.html"
+  to = "/"
   status = 301
   force = true
 
-# Keep repo files that aren't web pages from being served.
 [[redirects]]
-  from = "/netlify/*"
-  to = "/404.html"
-  status = 404
+  from = "/electrical-contractor-paperwork"
+  to = "/"
+  status = 301
   force = true
+
 [[redirects]]
-  from = "/package.json"
-  to = "/404.html"
-  status = 404
+  from = "/faq"
+  to = "/"
+  status = 301
   force = true
+
+[[redirects]]
+  from = "/gc-document-gap-review-sample"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/gc-document-gap-review"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hazcom-sample"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hazcom-update-pack"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/resources"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-contractor-paperwork"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-hazcom-document-updates"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-sds-access-on-jobsites"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/roofing-sds-inventory"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/written-hazcom-program-roofing-checklist"
+  to = "/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/README.md"
   to = "/404.html"

@@ -1,41 +1,11 @@
 # Bates Operations
 
-> Bates Operations, owned by Brianna Bates in Killeen, Texas, provides business startup, websites and branding, marketing, automation, CRM and software, administrative support, safety documentation and recurring support for contractors and small businesses. Contact: 469-891-6699; brianna@batesoperations.com. Projects and ongoing services are quoted by scope. The $149 Contractor Document Gap Review covers one contractor and one actual GC request.
+> Bates Operations, run by Brianna Bates, checks AI-generated product images against approved product references for creative studios. The pilot costs $149 for one batch of up to 50 stills across a maximum of 15 SKUs. Each file is returned as Pass, Flag or Reject. Image generation, retouching and certification are not included.
 
-Last updated: 2026-11-30
+## Pages
 
-## Business services
-- [Full service catalog](https://batesoperations.com/services.html): business startup assistance; branding and website development; marketing and lead generation; AI and business automation; CRM and software management; administrative and back-office support; safety and compliance documentation; recurring business support. Software subscriptions and ad spend are separate unless agreed. No guaranteed outcomes or regulated professional advice.
-
-## Document review and resources
-- [Home](https://batesoperations.com/): Business operations for contractors and small businesses.
-- [GC Document Gap Review](https://batesoperations.com/gc-document-gap-review.html): scope, deliverables, inputs and responsibilities.
-- [Simulated GC review sample](https://batesoperations.com/gc-document-gap-review-sample.html): invented electrical subcontractor request with eight items; six open, one ready for contractor approval and one awaiting assembly. Demonstration only; no actual client result, official records, submission or approval.
-- [Service FAQ](https://batesoperations.com/faq.html)
-- [About](https://batesoperations.com/about.html)
-- [Discuss a request](https://batesoperations.com/contact.html): send a short summary and due date; no checkout.
-
-## Industry-specific document support
-- [Electrical contractors](https://batesoperations.com/electrical-contractor-paperwork.html): Licenses, insurance, electrical safety paperwork, training records and GC onboarding files.
-- [Roofing contractors](https://batesoperations.com/roofing-contractor-paperwork.html): Fall protection records, HazCom and SDS files, crew records and GC onboarding paperwork.
-- Existing document cleanup and organization can be separately quoted even without an active GC request. The $149 GC Document Gap Review stays limited to one contractor and one actual GC request.
-
-## Responsibilities and scope
-- Contractors verify facts, provide genuine source records, obtain signatures, approve the packet and control submission.
-- Missing facts stay unknown. Organizing a record does not establish technical adequacy, completed training, insurance coverage or client acceptance.
-- Insurance, safety, training and legal judgments belong with the responsible client and qualified professionals.
-- Starting review excludes portal access/submission, technical certifications, legal/insurance opinions and unlimited revisions. Extra document preparation or ongoing work needs separate scope.
-- No guaranteed approval, platform score, compliance outcome or contract award. Independent of OSHA, ISNetworld and Avetta.
-- Send summaries only through the form/chat. Agree on secure file sharing before exchanging sensitive company or worker records; never send passwords.
-
-## Separate optional HazCom service
-- [Roofing HazCom pack](https://batesoperations.com/hazcom-update-pack.html): separate $149 one-time document service for eligible roofing contractors in federal OSHA states, built from client SDSs and actual practices. Confirm fit and timing before ordering. It is a separate service from the GC Document Gap Review.
-- [HazCom demo](https://batesoperations.com/hazcom-sample.html): earlier educational roofing sample, not a completed GC submission.
-
-## Educational roofing library
-- [Resources](https://batesoperations.com/resources.html)
-- [Commercial roofing paperwork checklist](https://batesoperations.com/commercial-roofing-contractor-paperwork-checklist.html)
-- [Roofing SDS inventory](https://batesoperations.com/roofing-sds-inventory.html)
-- [Written HazCom program checklist](https://batesoperations.com/written-hazcom-program-roofing-checklist.html)
-- [Jobsite SDS access](https://batesoperations.com/roofing-sds-access-on-jobsites.html)
-- [Keeping roofing HazCom records current](https://batesoperations.com/roofing-hazcom-document-updates.html)
+- [AI product image QA pilot](https://batesoperations.com/): the offer, price, limits and process
+- [Sample decisions](https://batesoperations.com/sample.html): how a Pass, a Flag and a Reject read, using a fictional product
+- [Five-image sample report](https://batesoperations.com/sample-report.html): a full sample report for a fictional candle, with decisions, severity and next steps
+- [How to check AI product images before client review](https://batesoperations.com/guide.html): free printable checklist
+- [Request a batch check](https://batesoperations.com/intake.html): send image count, SKU count and deadline
