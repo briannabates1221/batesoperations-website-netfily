@@ -79,7 +79,7 @@
     var usual = hint.textContent;
     input.addEventListener("input", function () {
       var over = Number(input.value) > r[1];
-      hint.textContent = over ? "The $149 pilot stops at " + r[1] + " " + r[2] + ". Send it anyway and I will tell you what is possible." : usual;
+      hint.textContent = over ? "A $149 single batch stops at " + r[1] + " " + r[2] + ". Send it anyway and I will tell you what is possible." : usual;
       hint.classList.toggle("over", over);
     });
   });
