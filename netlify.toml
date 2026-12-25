@@ -12,7 +12,33 @@
   status = 301
   force = true
 
-# Pages from the earlier contractor site send visitors to the home page.
+# Short addresses for the pilot pages.
+[[redirects]]
+  from = "/services"
+  to = "/services.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sample"
+  to = "/sample.html"
+  status = 301
+  force = true
+
+# The earlier contractor site is parked in /parked/. It stays in the repo but is never served.
+[[redirects]]
+  from = "/parked/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Old addresses from the earlier contractor site send visitors to the home page.
 [[redirects]]
   from = "/about.html"
   to = "/"
@@ -33,12 +59,6 @@
 
 [[redirects]]
   from = "/electrical-contractor-paperwork.html"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/faq.html"
   to = "/"
   status = 301
   force = true
@@ -98,12 +118,6 @@
   force = true
 
 [[redirects]]
-  from = "/services.html"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/written-hazcom-program-roofing-checklist.html"
   to = "/"
   status = 301
@@ -129,12 +143,6 @@
 
 [[redirects]]
   from = "/electrical-contractor-paperwork"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/faq"
   to = "/"
   status = 301
   force = true
@@ -189,12 +197,6 @@
 
 [[redirects]]
   from = "/roofing-sds-inventory"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/services"
   to = "/"
   status = 301
   force = true

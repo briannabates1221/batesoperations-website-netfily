@@ -363,3 +363,25 @@ footer p b{color:var(--navy);font-family:var(--head)}
 }
 @media (max-width:480px){.costs{grid-template-columns:1fr;gap:0}.costs li{padding:var(--s2) 0;border-bottom:1px solid var(--line)}}
 @media (max-width:480px){.calc{padding:var(--s3)}.calc-row{grid-template-columns:1fr 6rem}}
+
+/* Dec 25, 2026 rewrite: pilot pages */
+.hero-solo{padding-bottom:var(--s5)}
+.hero-solo h1{max-width:18ch}
+.hero-solo .lead{margin-top:var(--s3);max-width:44rem}
+.hero-solo .terms{margin-top:var(--s2)}
+.hero-solo .btn-row{margin-top:var(--s3)}
+.bottles{margin:0;background:#fff;border:1px solid var(--line)}
+.bottles svg{width:100%;height:auto}
+.bottles figcaption{padding:.8rem 1rem;font-size:.95rem;color:var(--slate);border-top:1px solid var(--line)}
+table.compare{min-width:36rem}
+table.compare th,table.compare td{padding:1rem 1.25rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.compare tbody th{color:var(--navy);font-weight:600;width:22%}
+.pilot-answer{color:var(--table-text);margin-top:var(--s2)}
+.intake-list{padding-left:1.4rem}
+.intake-list li{padding:.45rem 0}
+.intake-list b{color:var(--navy)}
+.qa-list{border-top:2px solid var(--navy);max-width:52rem}
+.qa{padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.qa h2{font-size:clamp(1.25rem,2.2vw,1.5rem);letter-spacing:-.01em}
+.qa p{margin-top:.6rem}
+

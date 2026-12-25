@@ -1,13 +1,28 @@
 # Bates Operations
 
-> Bates Operations, run by Brianna Bates, checks AI-generated product images against approved product references for creative studios. The batch check costs $149 for one batch of up to 50 stills across a maximum of 15 SKUs. Each file is returned as Pass, Flag or Reject. Image generation, retouching and certification are not included.
+> Bates Operations, run by Brianna Bates, offers an AI product image QA pilot for studios making AI product images for clients. Before client delivery, a studio sends one batch. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step. The pilot is $149 for one batch, up to 50 stills, maximum 15 SKUs.
 
-Based in Killeen, Texas. In-person batch walkthroughs in Killeen, Harker Heights, Copperas Cove, Belton, Temple, Waco, Georgetown, Round Rock and Austin. Phone (469) 891-6699. Email brianna@batesoperations.com. Google Business Profile: https://maps.google.com/maps?cid=619487079632774114
+## The AI product image QA pilot
+
+- Price: $149 pilot for one batch
+- Size: up to 50 stills, maximum 15 SKUs
+- Method: each file compared with the approved product reference
+- Result: Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step
+- Not included: making images, retouching, certification
+- Final approval: the client keeps final approval
+- Timing: confirmed after intake
+- Intake: image count, SKU count, deadline, approved references, proposed files, and a filename to SKU list with variant details
+- Audience: owners and producers at studios making AI product images for clients, mainly beauty and personal care, supplements and wellness, and packaged food and beverage brands
+- Sample: a fictional bottle. On the fictional bottle, Oat Wash became Oak Wash, and 250 mL became 200 mL.
+
+## Contact
+
+Based in Killeen, Texas. In person in Killeen, Harker Heights, Copperas Cove, Belton, Temple, Waco, Georgetown, Round Rock and Austin. Phone (469) 891-6699. Email brianna@batesoperations.com. Google Business Profile: https://maps.google.com/maps?cid=619487079632774114
 
 ## Pages
 
-- [AI product image QA](https://batesoperations.com/): the offer, price, limits and process
-- [Sample decisions](https://batesoperations.com/sample.html): how a Pass, a Flag and a Reject read, using a fictional product
-- [Five-image sample report](https://batesoperations.com/sample-report.html): a full sample report for a fictional candle, with decisions, severity and next steps
-- [How to check AI product images before client review](https://batesoperations.com/guide.html): free printable checklist
-- [Request a batch check](https://batesoperations.com/intake.html): send image count, SKU count and deadline
+- [AI Product Image QA for Studios](https://batesoperations.com/): what the pilot is, who it is for, and the price
+- [Services](https://batesoperations.com/services.html): the pilot as the one lead offer, plus the intake questions
+- [Sample](https://batesoperations.com/sample.html): the fictional bottle, Oat Wash became Oak Wash, 250 mL became 200 mL
+- [FAQ](https://batesoperations.com/faq.html): twelve questions answered from the pilot facts
+- [Request form](https://batesoperations.com/intake.html): ask for the sample or start the pilot

@@ -4,14 +4,19 @@ Static HTML, published by Netlify from main at batesoperations.com. No build ste
 
 ## Current focus
 
-AI product image QA for creative studios: a $149 pilot for one batch of up to 50 AI-generated stills across a maximum of 15 SKUs. Each file comes back as Pass, Flag or Reject.
+The AI product image QA pilot for studios: $149 for one batch, up to 50 stills, maximum 15 SKUs. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step.
 
 ## Pages
 
-- index.html: the offer, the interactive label check, price, process and questions
-- sample.html and sample-report.html: sample decisions and a five-image sample report (fictional product, not client work); sample-report.pdf is the same report as a PDF
-- guide.html: free printable checklist
-- intake.html: the batch-intake Netlify form, which posts to thanks.html
+- index.html: homepage, in the order world, cost, contrast, pilot, sample, not included, one call to action
+- services.html: the pilot as the one lead offer, plus the intake questions
+- sample.html: the fictional bottle sample (Oat Wash became Oak Wash, 250 mL became 200 mL)
+- faq.html: twelve questions with FAQPage schema
+- intake.html: the request Netlify form, which posts to thanks.html
+- sample-report.html, sample-report.pdf, guide.html: earlier pages, still live but not in the main menu
 - privacy.html, thanks.html, 404.html
+- llms.txt: plain summary for AI search tools
 
-The earlier contractor site (pages, chat bot and its Netlify function) is in this repo's history before the Dec 22, 2026 redesign. Its old page addresses redirect to the home page.
+## Parked
+
+The earlier contractor site is restored in parked/contractor-site/. Nothing links to it, robots.txt disallows it, and netlify.toml returns a 404 for /parked/*, so it is kept but not served. Old contractor addresses still redirect to the home page.
