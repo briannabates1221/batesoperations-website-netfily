@@ -4,14 +4,15 @@ Static HTML, published by Netlify from main at batesoperations.com. No build ste
 
 ## Current focus
 
-The AI product image QA pilot for studios: $149 for one batch, up to 50 stills, maximum 15 SKUs. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step.
+The AI product image QA batch check for studios: $149 for one batch, up to 50 stills, maximum 15 SKUs. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step.
 
 ## Pages
 
-- index.html: homepage, in the order world, cost, contrast, pilot, sample, not included, one call to action
-- services.html: the pilot as the one lead offer, plus the intake questions
+- index.html: homepage, in the order world, cost, contrast, batch check, sample, not included, one call to action
+- services.html: the batch check as the one lead offer, plus the intake questions
+- who-its-for.html: the three best fits (labeled products, marketplace listing sets, apparel) and what is compared for each
 - sample.html: the fictional bottle sample (Oat Wash became Oak Wash, 250 mL became 200 mL)
-- faq.html: twelve questions with FAQPage schema
+- faq.html: fifteen questions with FAQPage schema
 - intake.html: the request Netlify form, which posts to thanks.html
 - sample-report.html, sample-report.pdf, guide.html: earlier pages, still live but not in the main menu
 - privacy.html, thanks.html, 404.html

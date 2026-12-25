@@ -385,3 +385,11 @@ table.compare tbody th{color:var(--navy);font-weight:600;width:22%}
 .qa h2{font-size:clamp(1.25rem,2.2vw,1.5rem);letter-spacing:-.01em}
 .qa p{margin-top:.6rem}
 
+
+/* Who it is for: three fit cards */
+.niches{display:grid;gap:var(--s3);grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:var(--s4)}
+.niche{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);padding:var(--s3);border-radius:4px}
+.niche h3{margin-bottom:var(--s1)}
+.niche p{font-size:1rem}
+.sources{margin-top:var(--s3);font-size:.9rem;color:var(--slate)}
+.sources li{max-width:none}

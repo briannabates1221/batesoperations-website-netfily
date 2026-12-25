@@ -70,7 +70,7 @@
   size(true);
 })();
 
-// Intake form: say so early when a batch is larger than the pilot covers.
+// Intake form: say so early when a batch is larger than the batch check covers.
 (function () {
   [["images", 50, "images"], ["skus", 15, "SKUs"]].forEach(function (r) {
     var input = document.getElementById(r[0]);
@@ -79,7 +79,7 @@
     var usual = hint.textContent;
     input.addEventListener("input", function () {
       var over = Number(input.value) > r[1];
-      hint.textContent = over ? "The $149 pilot covers up to " + r[1] + " " + r[2] + "." : usual;
+      hint.textContent = over ? "The $149 batch check covers up to " + r[1] + " " + r[2] + "." : usual;
       hint.classList.toggle("over", over);
     });
   });

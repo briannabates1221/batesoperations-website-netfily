@@ -1,10 +1,10 @@
 # Bates Operations
 
-> Bates Operations, run by Brianna Bates, offers an AI product image QA pilot for studios making AI product images for clients. Before client delivery, a studio sends one batch. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step. The pilot is $149 for one batch, up to 50 stills, maximum 15 SKUs.
+> Bates Operations, run by Brianna Bates, offers an AI product image QA batch check for studios making AI product images for clients. Before client delivery, a studio sends one batch. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step. The batch check is $149 for one batch, up to 50 stills, maximum 15 SKUs.
 
-## The AI product image QA pilot
+## The AI product image QA batch check
 
-- Price: $149 pilot for one batch
+- Price: $149 batch check for one batch
 - Size: up to 50 stills, maximum 15 SKUs
 - Method: each file compared with the approved product reference
 - Result: Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step
@@ -12,7 +12,8 @@
 - Final approval: the client keeps final approval
 - Timing: confirmed after intake
 - Intake: image count, SKU count, deadline, approved references, proposed files, and a filename to SKU list with variant details
-- Audience: owners and producers at studios making AI product images for clients, mainly beauty and personal care, supplements and wellness, and packaged food and beverage brands
+- Audience: owners and producers at studios making AI product images for clients
+- Best fit: labeled products (beauty and personal care, supplements, food and drink), marketplace listing sets (Amazon, Etsy, Google Shopping), and apparel and accessories (logos, prints, colorways, tag text; not fit or sizing)
 - Sample: a fictional bottle. On the fictional bottle, Oat Wash became Oak Wash, and 250 mL became 200 mL.
 
 ## Contact
@@ -21,8 +22,9 @@ Based in Killeen, Texas. In person in Killeen, Harker Heights, Copperas Cove, Be
 
 ## Pages
 
-- [AI Product Image QA for Studios](https://batesoperations.com/): what the pilot is, who it is for, and the price
-- [Services](https://batesoperations.com/services.html): the pilot as the one lead offer, plus the intake questions
+- [AI Product Image QA for Studios](https://batesoperations.com/): what the batch check is, who it is for, and the price
+- [Services](https://batesoperations.com/services.html): the batch check as the one lead offer, plus the intake questions
+- [Who it's for](https://batesoperations.com/who-its-for.html): labeled products, marketplace listing sets, and apparel, with what is compared for each
 - [Sample](https://batesoperations.com/sample.html): the fictional bottle, Oat Wash became Oak Wash, 250 mL became 200 mL
-- [FAQ](https://batesoperations.com/faq.html): twelve questions answered from the pilot facts
-- [Request form](https://batesoperations.com/intake.html): ask for the sample or start the pilot
+- [FAQ](https://batesoperations.com/faq.html): fifteen questions answered from the batch check facts
+- [Request form](https://batesoperations.com/intake.html): ask for the sample or start a batch check
