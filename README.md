@@ -4,16 +4,16 @@ Static HTML, published by Netlify from main at batesoperations.com. No build ste
 
 ## Current focus
 
-The AI product image QA batch check for studios: $149 for one batch, up to 50 stills, maximum 15 SKUs. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step.
+100% remote B2B AI product image QA for e-commerce brands, marketplace sellers, CPG marketing teams and AI studios. Free five-image test; $149 per batch (up to 50 stills/15 SKUs, 48-hour turnaround after acceptance and complete inputs); $499 per month for up to four batches with priority turnaround. Pass, Flag or Reject per filename with severity, observed difference and next step; final approval remains with the client.
 
 ## Pages
 
-- index.html: homepage, in the order world, cost, contrast, batch check, sample, not included, one call to action
-- services.html: the batch check as the one lead offer, plus the intake questions
+- index.html: homepage with dual CTAs, sample table, offer choices, and independent review
+- services.html: free, batch and monthly QA, plus intake questions
 - who-its-for.html: the three best fits (labeled products, marketplace listing sets, apparel) and what is compared for each
 - sample.html: the fictional bottle sample (Oat Wash became Oak Wash, 250 mL became 200 mL)
-- faq.html: fifteen questions with FAQPage schema
-- intake.html: the request Netlify form, which posts to thanks.html
+- faq.html: questions with matching FAQPage schema
+- intake.html: the existing batch-intake Netlify form with distinct free, paid, monthly and sample choices; posts to thanks.html
 - sample-report.html, sample-report.pdf, guide.html: earlier pages, still live but not in the main menu
 - privacy.html, thanks.html, 404.html
 - llms.txt: plain summary for AI search tools
