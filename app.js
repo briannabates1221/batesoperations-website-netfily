@@ -70,19 +70,48 @@
   size(true);
 })();
 
-// Intake form: say so early when a batch is larger than the batch check covers.
+// Intake: preserve the existing Netlify form and preselect the actual request.
 (function () {
-  [["images", 50, "images"], ["skus", 15, "SKUs"]].forEach(function (r) {
-    var input = document.getElementById(r[0]);
-    var hint = document.getElementById(r[0] + "-hint");
-    if (!input || !hint) return;
-    var usual = hint.textContent;
-    input.addEventListener("input", function () {
-      var over = Number(input.value) > r[1];
-      hint.textContent = over ? "The $149 batch check covers up to " + r[1] + " " + r[2] + "." : usual;
-      hint.classList.toggle("over", over);
-    });
-  });
+  var form = document.getElementById("request-form");
+  if (!form) return;
+  var inputs = Array.prototype.slice.call(form.querySelectorAll('input[name="request"]'));
+  var images = document.getElementById("images");
+  var skus = document.getElementById("skus");
+  var imageHint = document.getElementById("images-hint");
+  var skuHint = document.getElementById("skus-hint");
+  var summary = document.getElementById("request-summary");
+  var button = document.getElementById("request-submit");
+  var key = new URLSearchParams(window.location.search).get("request");
+  var allowed = ["free","batch","monthly","sample"];
+  if (allowed.indexOf(key) !== -1) {
+    var chosen = document.getElementById("request-" + key);
+    if (chosen) chosen.checked = true;
+  }
+  function update() {
+    var selected = inputs.find(function (i) { return i.checked; });
+    var mode = selected ? selected.id.replace("request-", "") : "batch";
+    var free = mode === "free", monthly = mode === "monthly", sample = mode === "sample";
+    var maxImages = free ? 5 : 50;
+    var count = Number(images.value);
+    var over = !sample && count > maxImages;
+    var skuOver = !sample && !free && Number(skus.value) > 15;
+    if (free) {
+      images.setAttribute("max","5");
+      images.setCustomValidity(over ? "A free test covers up to five images. Choose the batch option for more." : "");
+    } else {
+      images.removeAttribute("max");
+      images.setCustomValidity("");
+    }
+    imageHint.textContent = sample ? "Not needed for the fictional sample." : (over ? (free ? "Choose five or fewer for the free test, or select the paid batch." : "The paid batch covers up to 50 stills; larger requests need separate scope.") : (free ? "Up to five stills in your free test." : "Up to 50 stills per paid batch."));
+    skuHint.textContent = sample ? "Not needed for the fictional sample." : (free ? "Provide the matching approved reference for each SKU." : (skuOver ? "The paid batch covers up to 15 SKUs; larger requests need separate scope." : "Maximum 15 SKUs per paid batch."));
+    imageHint.classList.toggle("over",over);
+    skuHint.classList.toggle("over",skuOver);
+    summary.textContent = free ? "Free test: up to five stills. No payment or obligation. I will agree on a private file transfer before reviewing." : monthly ? "Monthly QA: $499/month, up to four batches. This is an inquiry, not a subscription or payment." : sample ? "Fictional sample only: no actual product files are needed." : "$149 batch: up to 50 stills and 15 SKUs. A 48-hour window begins after acceptance and receipt of complete inputs.";
+    button.textContent = free ? "Request my free 5-image test" : monthly ? "Ask about monthly QA" : sample ? "Request fictional sample" : "Request my $149 batch check";
+  }
+  inputs.forEach(function(i){i.addEventListener("change",update);});
+  images.addEventListener("input",update); skus.addEventListener("input",update);
+  update();
 })();
 
 // Cost calculator: rework from the visitor's own numbers.
