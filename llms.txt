@@ -1,30 +1,18 @@
 # Bates Operations
 
-> Bates Operations, run by Brianna Bates, offers an AI product image QA batch check for studios making AI product images for clients. Before client delivery, a studio sends one batch. Each file is compared with the approved product reference and returned as Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step. The batch check is $149 for one batch, up to 50 stills, maximum 15 SKUs.
+> Independent, remote AI product image QA for e-commerce brands, Amazon and Etsy sellers, CPG teams and creative studios. Free five-image test, $149 batch check, and $499 monthly QA.
 
-## The AI product image QA batch check
-
-- Price: $149 batch check for one batch
-- Size: up to 50 stills, maximum 15 SKUs
-- Method: each file compared with the approved product reference
-- Result: Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step
-- Not included: making images, retouching, certification
-- Final approval: the client keeps final approval
-- Timing: confirmed after intake
-- Intake: image count, SKU count, deadline, approved references, proposed files, and a filename to SKU list with variant details
-- Audience: owners and producers at studios making AI product images for clients
-- Best fit: labeled products (beauty and personal care, supplements, food and drink), marketplace listing sets (Amazon, Etsy, Google Shopping), and apparel and accessories (logos, prints, colorways, tag text; not fit or sizing)
-- Sample: a fictional bottle. On the fictional bottle, Oat Wash became Oak Wash, and 250 mL became 200 mL.
-
-## Contact
-
-Based in Killeen, Texas. In person in Killeen, Harker Heights, Copperas Cove, Belton, Temple, Waco, Georgetown, Round Rock and Austin. Phone (469) 891-6699. Email brianna@batesoperations.com. Google Business Profile: https://maps.google.com/maps?cid=619487079632774114
-
-## Pages
-
-- [AI Product Image QA for Studios](https://batesoperations.com/): what the batch check is, who it is for, and the price
-- [Services](https://batesoperations.com/services.html): the batch check as the one lead offer, plus the intake questions
-- [Who it's for](https://batesoperations.com/who-its-for.html): labeled products, marketplace listing sets, and apparel, with what is compared for each
-- [Sample](https://batesoperations.com/sample.html): the fictional bottle, Oat Wash became Oak Wash, 250 mL became 200 mL
-- [FAQ](https://batesoperations.com/faq.html): fifteen questions answered from the batch check facts
-- [Request form](https://batesoperations.com/intake.html): ask for the sample or start a batch check
+- Free 5-image test: one check of up to five stills with approved references, no payment or obligation.
+- $149 batch: up to 50 stills, max 15 SKUs. 48-hour turnaround after acceptance and receipt of complete approved references, files and mapping.
+- Payment: submitting any request is free. The free five-image test and fictional sample never require payment. For an accepted $149 batch, scope and timing are confirmed by email before payment instructions; private file transfer follows payment confirmation. Monthly QA is an inquiry, not an automatic subscription.
+- $499/month QA: up to four batches per month within the same batch limits, priority turnaround.
+- Method: compare each file to its approved product reference. Pass, Flag or Reject per filename with severity, difference seen and next step. No retouching, image creation or certification. Final approval remains with the buyer or their client.
+- Audience: E-commerce brands, Amazon and Etsy sellers, CPG marketing teams and AI creative studios.
+- Nationwide, 100% remote. Contact: brianna@batesoperations.com.
+- [Services](https://batesoperations.com/services.html)
+- [Who it's for](https://batesoperations.com/who-its-for.html)
+- [Fictional bottle example](https://batesoperations.com/sample.html)
+- [Fictional five-image report](https://batesoperations.com/sample-report.html)
+- [FAQ](https://batesoperations.com/faq.html)
+- [Free test request](https://batesoperations.com/intake.html?request=free)
+- [Paid batch request](https://batesoperations.com/intake.html?request=batch)

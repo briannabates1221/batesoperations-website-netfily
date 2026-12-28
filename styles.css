@@ -393,3 +393,7 @@ table.compare tbody th{color:var(--navy);font-weight:600;width:22%}
 .niche p{font-size:1rem}
 .sources{margin-top:var(--s3);font-size:.9rem;color:var(--slate)}
 .sources li{max-width:none}
+
+/* Evidence table: visible words plus distinct status colours. */
+.qa-mark{font-weight:700;white-space:nowrap;color:var(--tone,var(--navy))}
+#request-summary{margin-bottom:var(--s3)}
