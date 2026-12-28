@@ -32,18 +32,18 @@
 
 <section class="hero"><div class="wrap hero-solo"><p class="crumbs"><a href="/">Bates Operations</a> / Request</p>
 <h1 style="font-size:clamp(2.1rem,4.8vw,3.2rem)">Request your AI product image check</h1>
-<p class="lead">Start with a free 5-image test, request a $149 batch check, or ask about monthly QA. No payment is required to request an assessment.</p>
-<p class="quiet" style="margin-top:1rem">This form does not take files. I will confirm scope and a private transfer route before you send authorized artwork. The 48-hour batch window starts after acceptance and complete inputs.</p></div></section>
+<p class="lead">Start with a free 5-image test, request a $149 batch check, or ask about monthly QA. Submitting this form is free; it does not charge you or start a subscription.</p>
+<p class="quiet" style="margin-top:1rem">This form does not take files. I'll confirm your request by email. If I accept a $149 batch, I'll send payment instructions before arranging private file transfer; the free test needs no payment. The 48-hour paid-batch window starts after acceptance and receipt of complete inputs.</p></div></section>
 <section class="sec paper"><div class="wrap">
 <form id="request-form" class="card" name="batch-intake" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company-fax">
 <input type="hidden" name="form-name" value="batch-intake">
 <p hidden><label>Leave this empty <input name="company-fax" tabindex="-1" autocomplete="off"></label></p>
 <fieldset><legend>What would you like?</legend><div class="choices">
-<label class="choice"><input type="radio" name="request" id="request-free" value="Request free 5-image test">Free 5-image test — $0</label>
-<label class="choice"><input type="radio" name="request" id="request-batch" value="Start a batch check" checked>$149 batch check</label>
+<label class="choice"><input type="radio" name="request" id="request-free" value="Request free 5-image test" required>Free 5-image test — $0</label>
+<label class="choice"><input type="radio" name="request" id="request-batch" value="Start a batch check">$149 batch check</label>
 <label class="choice"><input type="radio" name="request" id="request-monthly" value="Ask about monthly QA">$499/month QA inquiry</label>
 <label class="choice"><input type="radio" name="request" id="request-sample" value="Send the sample (fictional bottle)">Send the fictional sample</label></div></fieldset>
-<p class="quiet small" id="request-summary" aria-live="polite">Choose an option above. Free tests cover up to five stills; paid batches cover up to 50 stills and 15 SKUs.</p>
+<p class="quiet small" id="request-summary" aria-live="polite">Choose an option above. The free test is $0; paid batches cover up to 50 stills and 15 SKUs. Submitting a request is free.</p>
 <div class="pair"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
 <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div></div>
 <div class="field"><label for="studio">Business or studio name / website</label><input id="studio" name="studio" autocomplete="organization"></div>

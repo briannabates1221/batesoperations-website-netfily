@@ -4,7 +4,7 @@ Static HTML, published by Netlify from main at batesoperations.com. No build ste
 
 ## Current focus
 
-100% remote B2B AI product image QA for e-commerce brands, marketplace sellers, CPG marketing teams and AI studios. Free five-image test; $149 per batch (up to 50 stills/15 SKUs, 48-hour turnaround after acceptance and complete inputs); $499 per month for up to four batches with priority turnaround. Pass, Flag or Reject per filename with severity, observed difference and next step; final approval remains with the client.
+100% remote B2B AI product image QA for e-commerce brands, marketplace sellers, CPG marketing teams and AI studios. Free five-image test; $149 per batch (up to 50 stills/15 SKUs, 48-hour turnaround after acceptance and complete inputs); $499 per month for up to four batches with priority turnaround. Intake is not checkout; paid-batch payment instructions follow acceptance by email, and the free test requires no payment. No live payment link is included. Pass, Flag or Reject per filename with severity, observed difference and next step; final approval remains with the client.
 
 ## Pages
 

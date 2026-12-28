@@ -89,7 +89,18 @@
   }
   function update() {
     var selected = inputs.find(function (i) { return i.checked; });
-    var mode = selected ? selected.id.replace("request-", "") : "batch";
+    if (!selected) {
+      images.removeAttribute("max");
+      images.setCustomValidity("");
+      imageHint.textContent = "Free test: up to 5 stills. Paid batch: up to 50 stills.";
+      skuHint.textContent = "Paid batch: maximum 15 SKUs.";
+      imageHint.classList.toggle("over", false);
+      skuHint.classList.toggle("over", false);
+      summary.textContent = "Choose an option above. The free test is $0; submitting a request is free.";
+      button.textContent = "Send my request";
+      return;
+    }
+    var mode = selected.id.replace("request-", "");
     var free = mode === "free", monthly = mode === "monthly", sample = mode === "sample";
     var maxImages = free ? 5 : 50;
     var count = Number(images.value);
@@ -106,7 +117,7 @@
     skuHint.textContent = sample ? "Not needed for the fictional sample." : (free ? "Provide the matching approved reference for each SKU." : (skuOver ? "The paid batch covers up to 15 SKUs; larger requests need separate scope." : "Maximum 15 SKUs per paid batch."));
     imageHint.classList.toggle("over",over);
     skuHint.classList.toggle("over",skuOver);
-    summary.textContent = free ? "Free test: up to five stills. No payment or obligation. I will agree on a private file transfer before reviewing." : monthly ? "Monthly QA: $499/month, up to four batches. This is an inquiry, not a subscription or payment." : sample ? "Fictional sample only: no actual product files are needed." : "$149 batch: up to 50 stills and 15 SKUs. A 48-hour window begins after acceptance and receipt of complete inputs.";
+    summary.textContent = free ? "Free test: up to five stills. No payment or obligation. I will agree on a private file transfer before reviewing." : monthly ? "Monthly QA: $499/month, up to four batches. This is an inquiry, not a subscription or payment." : sample ? "Fictional sample only: no actual product files are needed." : "$149 batch: up to 50 stills and 15 SKUs. Submitting a request is free; payment instructions follow acceptance by email. The 48-hour window begins after acceptance and receipt of complete inputs.";
     button.textContent = free ? "Request my free 5-image test" : monthly ? "Ask about monthly QA" : sample ? "Request fictional sample" : "Request my $149 batch check";
   }
   inputs.forEach(function(i){i.addEventListener("change",update);});
