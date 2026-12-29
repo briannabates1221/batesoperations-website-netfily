@@ -5,6 +5,7 @@
 ## The AI product image QA batch check
 
 - Price: $149 batch check for one batch
+- Payment: by secure Stripe link, sent after the batch is accepted and timing is confirmed
 - Size: up to 50 stills, maximum 15 SKUs
 - Method: each file compared with the approved product reference
 - Result: Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step
