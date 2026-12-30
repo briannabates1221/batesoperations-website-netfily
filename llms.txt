@@ -1,11 +1,11 @@
 # Bates Operations
 
-> I am Brianna Bates. I help Amazon creative studios catch AI-generated product image errors before their clients do. My pilot is $149 for one batch of up to 50 stills, maximum 15 SKUs. I compare each Amazon listing or A+ image with the approved product reference and return Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step. Remote and nationwide, email only.
+> I am Brianna Bates. I help Amazon creative agencies catch AI-generated product image errors before their clients do. My batch check is $149 for one batch of up to 50 stills, maximum 15 SKUs. I compare each Amazon listing or A+ image with the approved product reference and return Pass, Flag, or Reject per filename, with severity, the difference seen, and the next step. Remote and nationwide, email only.
 
 ## Offer
 
-- Service: AI Product Image QA for Amazon Listing and A+ Content Studios
-- Price: $149 pilot batch
+- Service: AI Product Image QA for Amazon Listing and A+ Content Agencies
+- Price: $149 for one batch
 - Size: up to 50 stills, maximum 15 SKUs
 - Method: each file compared with the approved product reference
 - Result: Pass, Flag, or Reject per filename, with severity, difference, and next step
@@ -14,20 +14,22 @@
 - Final approval: the client keeps final approval
 - Timing: confirmed after intake
 - Intake: image count, SKU count, deadline, approved references, proposed files, and a filename to SKU list with variant details
-- Audience: Amazon listing and A+ content studios producing AI-generated product images for sellers
-- Sample: a fictional bottle. Oat Wash became Oak Wash, and 250 mL became 200 mL.
-- Pay: https://buy.stripe.com/6oU00c3xg0UUb3f1vrbZe00
+- Audience: Amazon listing and A+ content agencies producing AI-generated product images for sellers
+- Also for: AI beauty, skincare, and fragrance studios (still images, same $149 batch), and AI product video and UGC ad studios (issues listed with timestamps, quoted by email)
+- Sample: a fictional snack box. Cocoa Almond became Cocoa Almand, and 12 bars became 10 bars.
+- Payment: by secure link, emailed after the batch is accepted
 
 ## Contact
 
-Email brianna@batesoperations.com. Phone 469-891-6699. Remote and nationwide, email only.
+Email brianna@batesoperations.com. Remote and nationwide, email only.
 
 ## Pages
 
-- [Home](https://batesoperations.com/): Amazon listing and A+ AI image QA, pilot price, and sample
-- [Services](https://batesoperations.com/services.html): pilot details and intake questions
-- [Who it is for](https://batesoperations.com/who-its-for.html): labeled products, Amazon listing sets, A+ modules, and variants
-- [Sample](https://batesoperations.com/sample.html): fictional bottle sample
-- [FAQ](https://batesoperations.com/faq.html): direct answers about the pilot
+- [Home](https://batesoperations.com/): Amazon listing and A+ AI image QA, price, and sample
+- [Services](https://batesoperations.com/services.html): batch check details and intake questions
+- [Who it is for](https://batesoperations.com/who-its-for.html): Amazon listing and A+ agencies, AI video studios, and AI beauty studios
+- [Sample](https://batesoperations.com/sample.html): a main image sample on a fictional snack box
+- [Sample report](https://batesoperations.com/sample-report.html): a finished five-image report on a fictional candle
+- [FAQ](https://batesoperations.com/faq.html): direct answers about the batch check
 - [Checklist](https://batesoperations.com/guide.html): how to check AI Amazon images before client delivery
-- [Request form](https://batesoperations.com/intake.html): start a pilot or ask for the sample
+- [Request form](https://batesoperations.com/intake.html): start a batch check or ask for the sample

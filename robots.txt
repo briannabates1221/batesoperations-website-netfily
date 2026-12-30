@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /parked/
-Disallow: /pay.html
 Disallow: /thanks.html
 
 Sitemap: https://batesoperations.com/sitemap.xml

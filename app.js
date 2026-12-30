@@ -1,80 +1,129 @@
-// Hero inspection: the pair starts at thumbnail size, then opens for checking.
+// Bates Operations. Every page works without this file; it adds motion and shortcuts.
 (function () {
-  var table = document.querySelector("[data-inspect]");
-  if (!table) return;
-  var panel = table.querySelector(".panel");
-  var title = document.getElementById("i-title");
-  var text = document.getElementById("i-text");
-  var count = document.getElementById("i-count");
-  var row = document.getElementById("i-found");
-  var boxes = table.querySelectorAll("[data-box]");
-  var toggle = document.getElementById("i-toggle");
-  var cta = document.getElementById("i-cta");
-  var found = 0;
+  var d = document, $ = function (s, r) { return (r || d).querySelector(s); };
+  var all = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
+  var calm = matchMedia("(prefers-reduced-motion: reduce)");
+  var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
 
-  function tally() {
-    count.textContent = found + " of 2 found";
-    boxes.forEach(function (b, i) { b.classList.toggle("on", i < found); });
-  }
-
-  function size(thumb) {
-    table.classList.toggle("is-thumb", thumb);
-    toggle.textContent = thumb ? "View at full size" : "Back to thumbnail";
-    row.hidden = thumb;
-    if (thumb) {
-      panel.classList.remove("verdict");
-      if (cta) { cta.hidden = true; toggle.classList.remove("plain"); }
-      title.textContent = "At thumbnail size, they look the same.";
-      text.textContent = "One is the approved reference. One is the AI file. Open them up and look again.";
-    } else if (found < 2) {
-      title.textContent = "Two details changed.";
-      text.textContent = "Click the parts of the AI file that do not match the reference.";
-    } else {
-      verdict();
-    }
-    tally();
-  }
-
-  function verdict() {
-    panel.classList.add("verdict");
-    if (cta) { cta.hidden = false; toggle.classList.add("plain"); }
-    title.textContent = "Decision: Reject";
-    text.textContent = "You found both. The label says Oak Wash, 200 mL. The reference says Oat Wash, 250 mL. Now picture 50 files like this the night before client review.";
-  }
-
-  toggle.addEventListener("click", function () {
-    size(!table.classList.contains("is-thumb"));
+  // Sections arrive once. Anything already on screen is left alone.
+  var io = "IntersectionObserver" in window && new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      e.target.classList.add("arrive");
+      e.target.classList.remove("pre");
+    });
+  }, { rootMargin: "0px 0px -10% 0px" });
+  if (io) all("[data-reveal]").forEach(function (el) {
+    if (el.getBoundingClientRect().top > innerHeight) { el.classList.add("pre"); io.observe(el); }
   });
 
-  table.querySelectorAll(".spot").forEach(function (spot) {
-    spot.addEventListener("click", function () {
-      if (spot.classList.contains("found")) return;
-      if (spot.dataset.diff) {
-        spot.classList.add("found");
-        found += 1;
-        if (found === 2) verdict();
-        else {
-          title.textContent = "That is one.";
-          text.textContent = spot.dataset.diff;
-        }
-      } else {
-        spot.classList.add("same");
-        title.textContent = "This part matches.";
-        text.textContent = spot.dataset.same;
+  // Hero: find the two errors
+  var hunt = $("[data-hunt]");
+  if (hunt) {
+    var pic = $(".hunt-pic .pic", hunt), count = $("[data-count]", hunt), say = $("[data-say]", hunt);
+    var found = function (n) {
+      hunt.classList.add("f" + n);
+      var btn = $("[data-spot='" + n + "']", hunt);
+      if (btn) btn.disabled = true;
+      if (!(hunt.classList.contains("f1") && hunt.classList.contains("f2"))) {
+        count.textContent = "That's one."; say.textContent = "One more to find.";
       }
-      tally();
+    };
+    pic.addEventListener("click", function (e) {
+      if (hunt.classList.contains("f1") && hunt.classList.contains("f2")) return;
+      var s = e.target.closest("[data-spot]");
+      if (s) return found(s.dataset.spot);
+      count.textContent = "That part matches."; say.textContent = "Look at the words and numbers.";
+      pic.classList.remove("no"); void pic.offsetWidth; pic.classList.add("no");
+    });
+    $(".show", hunt).addEventListener("click", function () { found(1); found(2); });
+  }
+
+  // Statement and inspection bench follow the scroll
+  var big = $("[data-light]"), lines = big ? all("span", big) : [];
+  var scan = $("[data-scan]"), at = -1, shots, notes, picks;
+  if (big && !calm.matches) big.classList.add("dim");
+  function show(i) {
+    if (i === at) return;
+    at = i;
+    [shots, notes].forEach(function (l) { l.forEach(function (el, n) { el.classList.toggle("on", n === i); }); });
+    picks.forEach(function (b, n) {
+      if (n <= i) b.classList.add("seen");
+      if (n === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+    });
+  }
+  function pinned() { return scan.classList.contains("pin"); }
+  function fit() {
+    if (!scan) return;
+    scan.classList.toggle("pin", !calm.matches && innerHeight >= 600);
+    var svg = $(".shots svg", scan);
+    if (svg) scan.style.setProperty("--sheet", svg.getBoundingClientRect().height + "px");
+  }
+  function frame() {
+    queued = false;
+    if (big && big.classList.contains("dim")) lines.forEach(function (l) {
+      if (l.getBoundingClientRect().top < innerHeight * 0.68) l.classList.add("lit");
+    });
+    if (scan && pinned()) {
+      var r = scan.getBoundingClientRect();
+      show(clamp(Math.floor(-r.top / (r.height - innerHeight) * 5), 0, 4));
+    }
+  }
+  var queued = false;
+  function ask() { if (!queued) { queued = true; requestAnimationFrame(frame); } }
+  if (scan) {
+    shots = all(".shots>li", scan); notes = all(".notes>li", scan); picks = all("[data-shot]", scan);
+    picks.forEach(function (b, i) {
+      b.addEventListener("click", function () {
+        if (!pinned()) return show(i);
+        var r = scan.getBoundingClientRect();
+        scrollTo({ top: scrollY + r.top + (i + 0.5) / 5 * (r.height - innerHeight), behavior: "smooth" });
+      });
+    });
+    fit(); show(0);
+    addEventListener("resize", function () { fit(); ask(); });
+    calm.addEventListener("change", function () { fit(); if (big) big.classList.toggle("dim", !calm.matches); ask(); });
+  }
+  if (big || scan) { addEventListener("scroll", ask, { passive: true }); ask(); }
+
+  // Tabs
+  all("[data-tabs]").forEach(function (box) {
+    var tabs = all("[role=tab]", box), panels = all("[role=tabpanel]", box);
+    box.classList.add("panels-ready");
+    function pick(i, focus) {
+      tabs.forEach(function (t, n) { t.setAttribute("aria-selected", n === i); t.tabIndex = n === i ? 0 : -1; });
+      panels.forEach(function (p, n) { p.classList.toggle("on", n === i); });
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { pick(i); });
+      t.addEventListener("keydown", function (e) {
+        var to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault(); pick((to + tabs.length) % tabs.length, true);
+      });
     });
   });
 
-  toggle.hidden = false;
-  size(true);
-})();
+  // Price slider: carries the image count into the request form
+  var n = $("#n");
+  if (n) {
+    var run = function () {
+      $("#n-out").textContent = n.value;
+      $("#n-each").textContent = "That is $" + (149 / n.value).toFixed(2) + (n.value === "1" ? " for one image." : " an image.");
+      n.style.setProperty("--at", (n.value - 1) / 49 * 100 + "%");
+      $("[data-carry]").href = "intake.html?images=" + n.value;
+    };
+    n.addEventListener("input", run); run();
+    $("[data-carry]").href = "intake.html";
+  }
+  var images = $("#images"), q = parseInt(new URLSearchParams(location.search).get("images"), 10);
+  if (images && q >= 1 && q <= 50) images.value = q;
 
-// Intake form: say so early when a batch is larger than the batch check covers.
-(function () {
+  // Request form: say so early when a batch is larger than the batch check covers
   [["images", 50, "images"], ["skus", 15, "SKUs"]].forEach(function (r) {
-    var input = document.getElementById(r[0]);
-    var hint = document.getElementById(r[0] + "-hint");
+    var input = $("#" + r[0]), hint = $("#" + r[0] + "-hint");
     if (!input || !hint) return;
     var usual = hint.textContent;
     input.addEventListener("input", function () {
@@ -83,20 +132,15 @@
       hint.classList.toggle("over", over);
     });
   });
-})();
 
-// Cost calculator: rework from the visitor's own numbers.
-(function () {
-  var miss = document.getElementById("c-miss");
-  var hours = document.getElementById("c-hours");
-  var rate = document.getElementById("c-rate");
-  var out = document.getElementById("c-total");
-  if (!miss || !hours || !rate || !out) return;
-  function n(el) { var v = parseFloat(el.value); return isFinite(v) && v > 0 ? v : 0; }
-  function run() {
-    var total = Math.round(n(miss) * n(hours) * n(rate));
-    out.textContent = "$" + total.toLocaleString("en-US");
+  // Checklist count
+  var tally = $("[data-tally]");
+  if (tally) {
+    var boxes = all(".check input");
+    d.addEventListener("change", function () {
+      var k = boxes.filter(function (b) { return b.checked; }).length;
+      $("[data-done]").textContent = k;
+      tally.style.setProperty("--p", k / boxes.length);
+    });
   }
-  [miss, hours, rate].forEach(function (el) { el.addEventListener("input", run); });
-  run();
 })();

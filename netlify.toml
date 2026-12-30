@@ -12,7 +12,7 @@
   status = 301
   force = true
 
-# Short addresses for the pilot pages.
+# Short addresses.
 [[redirects]]
   from = "/services"
   to = "/services.html"
@@ -221,6 +221,48 @@
 
 [[redirects]]
   from = "/pay"
-  to = "/pay.html"
+  to = "/intake.html"
   status = 301
   force = true
+
+# The payment page was removed. Payment links are emailed to accepted clients.
+[[redirects]]
+  from = "/pay.html"
+  to = "/intake.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/who-its-for"
+  to = "/who-its-for.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sample-report"
+  to = "/sample-report.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guide"
+  to = "/guide.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/intake"
+  to = "/intake.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
