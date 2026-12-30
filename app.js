@@ -143,4 +143,24 @@
       tally.style.setProperty("--p", k / boxes.length);
     });
   }
+
+  // Newsletter reminder: once, after most of an article is read, never over the sign-up itself
+  var nudge = $("[data-nudge]"), sign = $("#signup");
+  if (nudge && sign && io) {
+    var seen = false;
+    try { seen = localStorage.getItem("news") === "no"; } catch (e) {}
+    if (!seen) {
+      nudge.classList.add("away"); nudge.hidden = false;
+      var ripe = false, near = false;
+      var set = function () { nudge.classList.toggle("away", !(ripe && !near && !seen)); };
+      new IntersectionObserver(function (es) { near = es[0].isIntersecting || es[0].boundingClientRect.top < 0; set(); }).observe(sign);
+      addEventListener("scroll", function () {
+        var b = $(".post .body"), r = b.getBoundingClientRect();
+        if (!ripe && (innerHeight - r.top) / r.height > 0.6) { ripe = true; set(); }
+      }, { passive: true });
+      var stop = function () { seen = true; set(); try { localStorage.setItem("news", "no"); } catch (e) {} };
+      $(".nudge-x", nudge).addEventListener("click", stop);
+      $(".btn", nudge).addEventListener("click", function () { stop(); setTimeout(function () { $("#news-email").focus({ preventScroll: true }); }, 500); });
+    }
+  }
 })();

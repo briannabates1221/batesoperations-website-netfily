@@ -33,3 +33,12 @@ Email brianna@batesoperations.com. Remote and nationwide, email only.
 - [FAQ](https://batesoperations.com/faq.html): direct answers about the batch check
 - [Checklist](https://batesoperations.com/guide.html): how to check AI Amazon images before client delivery
 - [Request form](https://batesoperations.com/intake.html): start a batch check or ask for the sample
+
+## The Second Look (newsletter)
+
+- [All articles](https://batesoperations.com/newsletter.html): short articles on catching AI product image errors
+- [Why does AI change your product label?](https://batesoperations.com/why-ai-changes-product-labels.html): AI image tools often redraw a label instead of copying it. See which details drift first and how to check them before your client does.
+- [The AI image was wrong. Is the agency responsible?](https://batesoperations.com/agency-responsibility-ai-product-images.html): The FTC says ad agencies can be held responsible for misleading claims. What that means for AI product images, and the record worth keeping.
+- [Does your Amazon image need the AI-generated people tag?](https://batesoperations.com/amazon-ai-generated-people-tag.html): When Amazon images need the contains-synthetic-performer tag, when they do not, and how to check that the tag is still in the file you deliver.
+- [How do you check an AI product video before delivery?](https://batesoperations.com/ai-product-video-review.html): A simple review for AI product video and UGC ads: compare the first, middle, and last frames, then check turns, hands, and label text.
+- [How do you check shades in AI beauty images?](https://batesoperations.com/ai-beauty-shade-accuracy.html): AI lighting can shift a lipstick or foundation shade. How to compare a full range side by side and spot the one that moved.
