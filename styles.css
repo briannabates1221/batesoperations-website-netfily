@@ -478,5 +478,10 @@ footer p b{color:var(--dark-foreground)}
 .sec.paper, .page-head .answer{--slate:#625f57}
 .hero .terms strong,.eyebrow{color:#e2896c}
 .calc-big span,.limits dt{color:#e2896c}
+.hero .crumbs,.hero .crumbs a,.page-head .crumbs,.page-head .crumbs a{color:var(--dark-muted)}
+.hero a:not(.btn):not(.brand):not(.crumbs a),.page-head a:not(.btn):not(.brand):not(.crumbs a){color:#e2896c}
+.page-head .answer a:not(.btn){color:#a94d30}
+.hero .ticks li::before{border-color:#91c7a2}
+form.card{background:var(--card)}
 /* Retain white text on Pass/Flag/Reject status colors and unmodified proof images. */
 @media print{body{background:#fff;color:#3d3929}.page-head{background:none;color:#3d3929}.page-head h1,.page-head .lead,.page-head .quiet,.page-head .crumbs,.page-head .crumbs a{color:#3d3929}}
