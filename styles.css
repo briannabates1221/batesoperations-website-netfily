@@ -399,6 +399,7 @@ footer{padding:3.25rem 0 2.75rem;background:var(--bg);border-top:1px solid var(-
 @media (max-width:860px){.posts a{grid-template-columns:minmax(0,1fr)}.post aside{position:static}.post figure{max-width:30rem}}
 @media (max-width:560px){.footer-grid{grid-template-columns:minmax(0,1fr)}.signup-row{grid-template-columns:minmax(0,1fr)}.links{gap:.4rem}.links a{font-size:.92rem;letter-spacing:-.01em}.record .facts{grid-template-columns:1fr 1fr}.nudge{right:.75rem;bottom:.75rem;width:calc(100% - 1.5rem);padding:1rem}}
 @media (prefers-reduced-motion:reduce){.nudge,.nudge.away{transform:none;transition:opacity .16s linear}.posts h3{transition:none}.posts a:hover h3{transform:none}}
+@media (max-width:359px){.links{flex-wrap:wrap;justify-content:flex-start;gap:0 1rem}}
 @media print{.nudge,.signup{display:none}}
 
 /* Price slider */
