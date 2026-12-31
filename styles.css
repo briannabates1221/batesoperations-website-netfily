@@ -480,3 +480,15 @@ input[type=checkbox]{accent-color:var(--accent-ink)}
 }
 @keyframes fade{from{opacity:0}}
 @media print{.pre{opacity:1;transform:none}.tally-box{display:none}.check input{accent-color:#000}}
+
+/* Keep the six-link menu readable on smaller screens. */
+@media(max-width:1140px){.top .links-qa{gap:.8rem}}
+@media(min-width:861px) and (max-width:1020px){
+  .top-qa .wrap{flex-wrap:wrap;gap:0 1rem;padding:.7rem 0 0}
+  .top-qa nav{order:3;width:100%}
+  .top .links-qa{justify-content:space-between}
+}
+@media(max-width:620px){
+  .top .links-qa{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:0 .35rem}
+  .links-qa a{display:flex;align-items:center;min-height:44px;padding:.3rem 0}
+}
